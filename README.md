@@ -30,7 +30,7 @@
 
 - 🔗 [n8n-nodes-ransomware-live](https://github.com/Jacox98/n8n-nodes-ramsonware-live) → Custom n8n node for ransomware live feed  
 - 🔗 [checkmk-fortios-fw](https://github.com/Jacox98/checkmk-fortios-fw) → Checkmk plugin to monitor FortiGate firmware & system  
-
+- 🔗 [checkmk-fortios-ipsec](https://github.com/Jacox98/checkmk-fortios-ipsec) → Checkmk plugin to monitor FortiGate IPSEC
 ---
 
 ## 💻 Tech Stack
